@@ -9,6 +9,7 @@ data "terraform_remote_state" "root_ws" {
   backend = "remote"
 
   config = {
+    organization = "jl-test-org"
     workspaces = {
       name = "terraform-trigger-test"
     }
